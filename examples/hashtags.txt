@@ -1,0 +1,23 @@
+# Instagram hashtag group — 15 memecoin / viral-potential tags
+# One hashtag per line. Leading # is optional; comments after whitespace are OK.
+
+# Broad niche and trading chatter
+memecoin
+memecoins
+crypto
+cryptotrading
+cryptoreels
+altcoins
+
+# Chains, launchpads and tracking tools
+solana
+pumpfun
+fourmeme
+dexscreener
+
+# Individual meme coins
+dogecoin
+pepe
+bonk
+popcat
+fartcoin
